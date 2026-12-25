@@ -148,8 +148,8 @@ Connect an Android device with USB debugging enabled and run the project from An
 Designed with lightweight performance and low-end Android devices in mind.
 
 Development and testing include:
-- OPPO A17
-- Android 12
+
+- Android 9
 - 4 GB RAM
 
 Compatibility with other Android devices may vary depending on hardware and sensor availability.
