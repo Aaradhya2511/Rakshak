@@ -1,0 +1,6 @@
+{
+  "name": "Rakshak AI",
+  "description": "Offline-first AI survival, emergency SOS, tactical navigation, and first-aid assistant",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

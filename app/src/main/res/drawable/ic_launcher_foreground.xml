@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.68"
+        android:scaleY="0.68"
+        android:translateX="17.28"
+        android:translateY="17.28">
+        <!-- Outer Tactical Octagonal Shield Crest -->
+        <path
+            android:pathData="M54,8 L90,22 L90,56 C90,78 74,94 54,101 C34,94 18,78 18,56 L18,22 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="18"
+                    android:startY="8"
+                    android:endX="90"
+                    android:endY="101"
+                    android:type="linear">
+                    <item android:offset="0.0" android:color="#FF6D00" />
+                    <item android:offset="0.55" android:color="#FF3D00" />
+                    <item android:offset="1.0" android:color="#D50000" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Inner Obsidian Armor Core -->
+        <path
+            android:fillColor="#0B0E14"
+            android:pathData="M54,15 L83,27 L83,55 C83,73 70,87 54,93 C38,87 25,73 25,55 L25,27 Z" />
+
+        <!-- Cyan Telemetry Ring -->
+        <path
+            android:strokeColor="#06B6D4"
+            android:strokeWidth="2.2"
+            android:pathData="M54,53m-21,0a21,21 0,1 1,42 0a21,21 0,1 1,-42 0" />
+
+        <!-- Golden-Amber 4-Point Polaris Compass Star -->
+        <path
+            android:fillColor="#FFC107"
+            android:pathData="M54,24 L60.5,46.5 L83,53 L60.5,59.5 L54,82 L47.5,59.5 L25,53 L47.5,46.5 Z" />
+
+        <!-- Crimson North Pointer -->
+        <path
+            android:fillColor="#FF5722"
+            android:pathData="M54,24 L60.5,46.5 L54,53 L47.5,46.5 Z" />
+
+        <!-- Center AI Core Node -->
+        <path
+            android:fillColor="#0B0E14"
+            android:pathData="M54,53m-6.5,0a6.5,6.5 0,1 1,13 0a6.5,6.5 0,1 1,-13 0" />
+        <path
+            android:fillColor="#10B981"
+            android:pathData="M54,53m-3.5,0a3.5,3.5 0,1 1,7 0a3.5,3.5 0,1 1,-7 0" />
+    </group>
+</vector>

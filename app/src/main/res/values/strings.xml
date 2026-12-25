@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Rakshak AI</string>
+    <string name="tagline">YOUR SAFETY. YOUR SURVIVAL.</string>
+    <string name="status_offline_ready">OFFLINE VAULT READY • ZERO-NET MODE</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_emergency">SOS</string>
+    <string name="nav_ai">Triage</string>
+    <string name="nav_maps">Compass</string>
+    <string name="nav_guides">First Aid</string>
+    <string name="nav_downloads">Vault</string>
+    <string name="nav_device_guide">Diagnostics</string>
+    <string name="emergency_assistance_title">Emergency Assistance</string>
+    <string name="emergency_assistance_sub">SOS Siren, 112 Dialer, Morse Torch &amp; Saved Contacts</string>
+    <string name="offline_ai_title">Offline Survival Triage</string>
+    <string name="offline_ai_sub">Rule-Based First-Aid &amp; Survival Keyword Matcher (Offline)</string>
+    <string name="offline_maps_title">Compass &amp; Waypoint Bearing</string>
+    <string name="offline_maps_sub">Sensor-Fused Compass, Live GPS Fix &amp; Coordinate Bearing</string>
+    <string name="survival_first_aid_title">Survival &amp; First Aid</string>
+    <string name="survival_first_aid_sub">Step-by-step Trauma, CPR, Snakebite &amp; Shelter Guides</string>
+    <string name="offline_downloads_title">Offline Resource Vault</string>
+    <string name="offline_downloads_sub">Bundled Local Modules, Storage Telemetry &amp; Planned Packs</string>
+    <string name="device_setup_title">Device Diagnostics</string>
+    <string name="device_setup_sub">Detected Hardware, Sensors, RAM &amp; Storage Telemetry</string>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="160dp"
+    android:viewportWidth="360"
+    android:viewportHeight="160">
+    <!-- Deep Obsidian Background -->
+    <path
+        android:fillColor="#0E131B"
+        android:pathData="M0,0h360v160h-360z" />
+    <!-- Topographic Grid Lines -->
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1"
+        android:pathData="M0,32L360,32 M0,64L360,64 M0,96L360,96 M0,128L360,128 M60,0L60,160 M120,0L120,160 M180,0L180,160 M240,0L240,160 M300,0L300,160" />
+    <!-- Topographic Mountain Contour Waves -->
+    <path
+        android:strokeColor="#33FF5722"
+        android:strokeWidth="1.5"
+        android:pathData="M0,130 Q70,80 140,115 T280,75 T360,105" />
+    <path
+        android:strokeColor="#55FFC107"
+        android:strokeWidth="1.5"
+        android:pathData="M0,145 Q85,95 160,125 T300,88 T360,120" />
+    <!-- Radar Concentric Rings on Right -->
+    <path
+        android:strokeColor="#3310B981"
+        android:strokeWidth="1.2"
+        android:pathData="M295,80m-55,0a55,55 0,1 1,110 0a55,55 0,1 1,-110 0" />
+    <path
+        android:strokeColor="#5510B981"
+        android:strokeWidth="1.2"
+        android:pathData="M295,80m-35,0a35,35 0,1 1,70 0a35,35 0,1 1,-70 0" />
+    <path
+        android:strokeColor="#8810B981"
+        android:strokeWidth="1.5"
+        android:pathData="M295,80m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
+    <!-- Radar Crosshair & Sweep Line -->
+    <path
+        android:strokeColor="#AA10B981"
+        android:strokeWidth="1.5"
+        android:pathData="M295,80L335,45" />
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M315,62m-3.5,0a3.5,3.5 0,1 1,7 0a3.5,3.5 0,1 1,-7 0" />
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M275,95m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+</vector>
